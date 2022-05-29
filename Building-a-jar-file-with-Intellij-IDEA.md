@@ -19,13 +19,13 @@ Click on the folder icon and choose `ProcessingStarter` as your Main class
 
 ***
 
-Your window shut look like that (except for the path at the bottom)
+Your window should look like that (except for the path at the bottom)
 
 <img width="431" alt="2022-05-29 13_29_38-Project Structure" src="https://user-images.githubusercontent.com/8050391/170866148-1ee618e0-ac04-4b27-a305-a15781ab75ff.png">
 
 ***
 
-Click OK to get back to the Project Structure window. IT should look something like that
+Click OK to get back to the Project Structure window. It should look something like that. No changes needed.
 
 <img width="971" alt="2022-05-29 13_30_13-ProcessingTest" src="https://user-images.githubusercontent.com/8050391/170866196-2f58f317-18fe-4c2f-bd42-11cf12433fb1.png">
 
